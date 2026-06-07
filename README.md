@@ -29,7 +29,7 @@ I'm Kalicherla Vikash, a B.Tech Artificial Intelligence student passionate about
 
 - GitHub: https://github.com/kalicherlavikash
 - LinkedIn: https://linkedin.com/in/your-profile
-- Email: your-kalicherlavikash97@example.com
+- Email: your-kalicherlavikash97@gmail.com
 
   ## 💻 Tech Stack
 
