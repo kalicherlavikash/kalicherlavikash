@@ -1,6 +1,6 @@
 ## About Me
 
-I'm Vikash, a B.Tech Artificial Intelligence student passionate about AI, Machine Learning, and technology. Currently learning Python and Japanese (JLPT N5). My goal is to build innovative AI solutions and pursue advanced studies and research in Japan.
+I'm Kalicherla Vikash, a B.Tech Artificial Intelligence student passionate about AI, Machine Learning, and technology. Currently learning Python and Japanese (JLPT N5). My goal is to build innovative AI solutions and pursue advanced studies and research in Japan.
 
 
 ## 🌱 Currently Learning
