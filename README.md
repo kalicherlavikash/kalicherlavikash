@@ -64,11 +64,6 @@ I'm Kalicherla Vikash, a B.Tech Artificial Intelligence student passionate about
 ![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kalicherlavikash&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kalicherlavikash&layout=compact&theme=default)
 
 ## 📈 GitHub Activity
 
